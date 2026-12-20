@@ -123,7 +123,7 @@ Does not exist.
 
 #### Version 2 (`enhanced=true`)
 
-When `enhanced=true` is passed, the response includes `kind` to classify lyric tracks, optional exact `line.end` timing, [`cueLine`](../../responses/cueline) arrays with word/syllable-level timing, cue `byteStart` / `byteEnd` offsets into `cueLine.value`, optional per-entry [`agents`](../../responses/agent) metadata for agent attribution, and additional tracks such as translations and pronunciations. Translation tracks can include an optional [`type`](../../responses/structuredlyrics/#translation-type) to indicate whether the translation can be displayed alongside the original lyrics (`subtitle`) or selected by the user to replace the original lyrics on screen (`replacement`).
+When `enhanced=true` is passed, the response includes `kind` to classify lyric tracks, optional exact `line.end` timing, [`cueLine`](../../responses/cueline) arrays with word/syllable-level timing, cue `byteStart` / `byteEnd` offsets into `cueLine.value`, optional per-entry [`agents`](../../responses/agent) metadata for agent attribution, and additional tracks such as translations and pronunciations. A translation may include a [`type`](../../responses/structuredlyrics/#translation-type) indicating whether it can accompany the primary lyrics (`subtitle`) or take their place when selected (`replacement`).
 
 {{% alert color="primary" %}} `http://your-server/rest/getLyricsBySongId.view?id=456&enhanced=true&u=demo&p=demo&v=1.13.0&c=AwesomeClientName&f=json` {{% /alert %}}
 
